@@ -1,42 +1,39 @@
-Ex03 To-Do List using JavaScript
-Date:16/8/2026
+# Ex03 To-Do List using JavaScript
+## Date:14/8/2026
 REG NO: 212225230060
-
-AIM
+## AIM
 To create a To-do Application with all features using JavaScript.
 
-ALGORITHM
-STEP 1
+## ALGORITHM
+### STEP 1
 Build the HTML structure (index.html).
 
-STEP 2
+### STEP 2
 Style the App (style.css).
 
-STEP 3
+### STEP 3
 Plan the features the To-Do App should have.
 
-STEP 4
+### STEP 4
 Create a To-do application using Javascript.
 
-STEP 5
+### STEP 5
 Add functionalities.
 
-STEP 6
+### STEP 6
 Test the App.
 
-STEP 7
+### STEP 7
 Open the HTML file in a browser to check layout and functionality.
 
-STEP 8
+### STEP 8
 Fix styling issues and refine content placement.
 
-STEP 9
+### STEP 9
 Deploy the website.
 
-STEP 10
+### STEP 10
 Upload to GitHub Pages for free hosting.
-
-PROGRAM
 ```
 TODO.JSX
 
@@ -632,5 +629,6 @@ OUTPUT
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 10 43 22 AM" src="https://github.com/user-attachments/assets/421d4712-4ac7-475c-b2c9-4ae265c98d52" />
 
-RESULT
-The program for creating ToDo-app using JavaScript is executed successfully.
+## RESULT
+The program for creating To-do list using JavaScript is executed successfully.
+```
